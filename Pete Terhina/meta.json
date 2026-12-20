@@ -1,0 +1,39 @@
+{
+  "title": "Pete Terhina",
+  "description": "M5:E2 — Mickey membantu Pete Kaki Buntung mengembalikan semangatnya.",
+  "tags": [
+    "Musim 5",
+    "M5:E2"
+  ],
+  "sourceFile": "Pete Terhina.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 90,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M5E2:019ed18c-ecf3-7e81-9cbc-3080b6a24143",
+  "createdAt": "2026-01-01T10:43:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
