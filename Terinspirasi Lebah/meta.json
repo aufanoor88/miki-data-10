@@ -1,0 +1,29 @@
+{
+  "title": "Terinspirasi Lebah",
+  "description": "M4:E5 — Seekor lebah mengganggu Mickey saat sedang dilukis.",
+  "tags": [
+    "Musim 4",
+    "M4:E5"
+  ],
+  "sourceFile": "Terinspirasi Lebah.mp4",
+  "segmentTime": 6,
+  "subtitles": [],
+  "posterSource": "disneyplus:M4E5:c0478374-d89a-4134-89b6-77b1e9ec2402",
+  "createdAt": "2026-01-01T10:59:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
