@@ -1,0 +1,39 @@
+{
+  "title": "Tahun Anjing",
+  "description": "M4:E13 — Makhluk misterius mencuri hidangan Tahun Baru Imlek",
+  "tags": [
+    "Musim 4",
+    "M4:E13"
+  ],
+  "sourceFile": "Tahun Anjing.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 26,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M4E13:5f2260a5-041f-49cc-bf02-405f3f69b14b",
+  "createdAt": "2026-01-01T10:51:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
