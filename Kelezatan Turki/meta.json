@@ -1,0 +1,39 @@
+{
+  "title": "Kelezatan Turki",
+  "description": "M3:E12 — Para pedagang mengancam kios Mickey di Grand Bazaar.",
+  "tags": [
+    "Musim 3",
+    "M3:E12"
+  ],
+  "sourceFile": "Kelezatan Turki.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 42,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E12:43f6ba96-7cf0-4389-b274-037fda41aa81",
+  "createdAt": "2026-01-01T11:10:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
