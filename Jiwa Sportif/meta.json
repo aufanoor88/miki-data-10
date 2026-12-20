@@ -1,0 +1,39 @@
+{
+  "title": "Jiwa Sportif",
+  "description": "M3:E18 — Goofy belajar arti sportivitas.",
+  "tags": [
+    "Musim 3",
+    "M3:E18"
+  ],
+  "sourceFile": "Jiwa Sportif.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 81,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E18:a11e3188-6580-4e07-9af0-4df75b13d2ff",
+  "createdAt": "2026-01-01T11:04:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
