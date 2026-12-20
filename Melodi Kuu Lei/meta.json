@@ -1,0 +1,39 @@
+{
+  "title": "Melodi Kuu Lei",
+  "description": "M3:E14 — Mickey Mouse menjalani petualangan mistis di Hawaii.",
+  "tags": [
+    "Musim 3",
+    "M3:E14"
+  ],
+  "sourceFile": "Melodi Kuu Lei.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 119,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E14:f06dcbe3-31bc-4e82-98af-447ffd83f431",
+  "createdAt": "2026-01-01T11:08:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
