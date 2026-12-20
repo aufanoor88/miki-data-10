@@ -1,0 +1,39 @@
+{
+  "title": "Keputusan Terbelah",
+  "description": "M3:E17 — Ciptaan Profesor Von Drake membelah Donald jadi dua",
+  "tags": [
+    "Musim 3",
+    "M3:E17"
+  ],
+  "sourceFile": "Keputusan Terbelah.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 143,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E17:4dc067cc-9c4e-41de-a5f8-71622249cc94",
+  "createdAt": "2026-01-01T11:05:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
