@@ -1,0 +1,39 @@
+{
+  "title": "Lagu Ulang Tahun",
+  "description": "M4:E9 — Minnie berusaha agar Mickey tidak menemukan hadiahnya.",
+  "tags": [
+    "Musim 4",
+    "M4:E9"
+  ],
+  "sourceFile": "Lagu Ulang Tahun.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 69,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M4E9:5983f517-68ad-4fcd-8927-98eb4940c0be",
+  "createdAt": "2026-01-01T10:55:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
