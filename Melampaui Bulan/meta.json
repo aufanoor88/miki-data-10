@@ -1,0 +1,39 @@
+{
+  "title": "Melampaui Bulan",
+  "description": "M5:E13 — Mickey dan Minnie keliling dunia bersama Bulan.",
+  "tags": [
+    "Musim 5",
+    "M5:E13"
+  ],
+  "sourceFile": "Melampaui Bulan.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 81,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M5E13:da90903a-b409-460d-8730-068320a38925",
+  "createdAt": "2026-01-01T10:32:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
