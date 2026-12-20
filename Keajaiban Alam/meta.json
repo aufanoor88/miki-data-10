@@ -1,0 +1,39 @@
+{
+  "title": "Keajaiban Alam",
+  "description": "M4:E8 — Mickey dan Minnie masuk ke sebuah tambang terbengkalai.",
+  "tags": [
+    "Musim 4",
+    "M4:E8"
+  ],
+  "sourceFile": "Keajaiban Alam.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 54,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M4E8:a1318824-7326-4177-86aa-5e7cc4921efa",
+  "createdAt": "2026-01-01T10:56:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
