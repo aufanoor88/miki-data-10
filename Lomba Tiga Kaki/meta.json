@@ -1,0 +1,39 @@
+{
+  "title": "Lomba Tiga Kaki",
+  "description": "M4:E7 — Mickey bertekad memenangkan lomba lari tiga kaki secara adil.",
+  "tags": [
+    "Musim 4",
+    "M4:E7"
+  ],
+  "sourceFile": "Lomba Tiga Kaki.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 72,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M4E7:038143a8-70c7-4e11-8802-3b6e8e4c11d9",
+  "createdAt": "2026-01-01T10:57:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
