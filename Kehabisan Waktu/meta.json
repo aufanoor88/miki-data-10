@@ -1,0 +1,39 @@
+{
+  "title": "Kehabisan Waktu",
+  "description": "M5:E8 — Mickey dan Donald menyelamatkan Goofy dari masa lalu.",
+  "tags": [
+    "Musim 5",
+    "M5:E8"
+  ],
+  "sourceFile": "Kehabisan Waktu.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 149,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M5E8:17b79505-385d-4317-823b-8d025918d670",
+  "createdAt": "2026-01-01T10:37:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
