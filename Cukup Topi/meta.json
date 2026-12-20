@@ -1,0 +1,39 @@
+{
+  "title": "Cukup Topi",
+  "description": "M5:E5 — Mickey menyadari ternyata semua temannya punya topi.",
+  "tags": [
+    "Musim 5",
+    "M5:E5"
+  ],
+  "sourceFile": "Cukup Topi.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 76,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M5E5:188702db-faea-478c-bd75-5800fa399a8a",
+  "createdAt": "2026-01-01T10:40:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
