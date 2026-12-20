@@ -1,0 +1,39 @@
+{
+  "title": "Gardu Tol Untuk Siapa",
+  "description": "M5:E7 — Mickey merasa bersalah setelah gagal membayar tol.",
+  "tags": [
+    "Musim 5",
+    "M5:E7"
+  ],
+  "sourceFile": "Gardu Tol Untuk Siapa.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 75,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M5E7:cfb7947e-391e-44a3-9cd5-69b373f6d7d1",
+  "createdAt": "2026-01-01T10:38:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
