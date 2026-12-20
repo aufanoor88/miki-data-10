@@ -1,0 +1,39 @@
+{
+  "title": "Tanpa Reservasi",
+  "description": "M3:E16 — Minnie dan teman-teman mencoba masuk ke restoran mewah.",
+  "tags": [
+    "Musim 3",
+    "M3:E16"
+  ],
+  "sourceFile": "Tanpa Reservasi.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 78,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E16:8336ea6a-eb84-485d-a0f6-0c93b9301a00",
+  "createdAt": "2026-01-01T11:06:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
